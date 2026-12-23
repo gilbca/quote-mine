@@ -6,147 +6,108 @@
 <title>Quote Mine: Privacy and Support</title>
 <meta name="description" content="Quote Mine keeps the funny things your friends say. Its privacy policy and how to get help.">
 <style>
-  :root {
-    color-scheme: light dark;
-    --paper: #F2F2EE; --card: #FFFFFF; --edge: #D6D7D1; --ink: #1C2541; --muted: #5A6178; --gold: #F5E663;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --paper: #0E1119; --card: #1B2030; --edge: #2E3446; --ink: #ECECE6; --muted: #A2A8B9; --gold: #DDCF5C; }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0; background: var(--paper); color: var(--ink);
-    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
-  header { margin-bottom: 40px; }
-  .name { font-size: 40px; line-height: 1.1; font-weight: 900; letter-spacing: -0.01em; margin: 0; }
-  .name::after { content: ""; display: block; width: 72px; height: 10px; margin-top: 12px; background: var(--gold); border: 1.5px solid #1C2541; border-radius: 2px; }
-  .phrase { margin: 14px 0 0; font-weight: 600; }
-  .what { margin: 8px 0 0; color: var(--muted); }
-  nav { margin-top: 20px; display: flex; gap: 20px; flex-wrap: wrap; }
-  a { color: var(--ink); text-underline-offset: 3px; }
-  section { background: var(--card); border: 1px solid var(--edge); border-radius: 14px; padding: 28px 24px; margin-top: 24px; }
-  h2 { font-size: 26px; line-height: 1.2; font-weight: 800; margin: 0 0 4px; }
-  h3 { font-size: 18px; line-height: 1.3; font-weight: 700; margin: 28px 0 6px; }
-  p { margin: 0 0 12px; }
-  ul, ol { margin: 0 0 12px; padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  .date, footer { color: var(--muted); font-size: 15px; }
-  .short { margin: 16px 0 0; padding: 14px 16px; border-left: 6px solid var(--gold); background: var(--paper); border-radius: 4px; font-weight: 600; }
-  footer { margin-top: 32px; text-align: center; }
+:root{color-scheme:light dark;--ground:#fff;--ink:#1c1c1e;--dim:#5f5f66;--line:#dcdce1;--link:#b01a5a;--wash:#fdeef4}
+@media (prefers-color-scheme:dark){:root{--ground:#000;--ink:#f2f2f7;--dim:#a5a5aa;--line:#323236;--link:#ff78ab;--wash:#1d0a12}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:linear-gradient(var(--wash),var(--ground) 460px) no-repeat var(--ground);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 72px}
+h1,h2,h3{font-family:ui-serif,"New York",Georgia,serif;line-height:1.2;text-wrap:balance}
+.icon{width:88px;height:88px;display:block}
+h1{font-size:44px;margin:20px 0 6px}
+.phrase{font-size:20px;margin:0}
+.what{color:var(--dim);margin:8px 0 0}
+nav{margin-top:20px;display:flex;gap:8px 24px;flex-wrap:wrap}
+nav a{padding:10px 0;font-weight:600}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
+section{margin-top:64px}
+h2{font-size:32px;margin:0 0 4px}
+h3{font-size:21px;margin:36px 0 8px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:8px}
+.date,footer{color:var(--dim);font-size:15px}
+.short{font-size:19px;margin:16px 0 0}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{padding:14px 28px 14px 0;font-weight:600;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:21px;width:8px;height:8px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg);top:25px}
+details>:last-child{margin-bottom:18px}
+footer{margin-top:64px}
+@media print{details>*{display:block}}
 </style>
 </head>
 <body>
 <main>
-  <header>
-    <h1 class="name">Quote Mine</h1>
-    <p class="phrase">Comedy gold from your friends</p>
-    <p class="what">An iPhone app for saving the funny things your friends say: the quote, who said it, when, and what was going on.</p>
-    <nav><a href="#privacy">Privacy Policy</a><a href="#support">Support</a></nav>
-  </header>
+<header>
+<svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2B3B"/><stop offset="1" stop-color="#202130"/></linearGradient></defs><rect width="1024" height="1024" rx="228" fill="url(#g)"/><path fill="#FFC83D" d="M405.26 323.28 L397.41 330.07 C374.56 351.56 363.06 380.36 363.06 416.57 C363.06 447.15 375.10 472.42 399.22 492.37 C420.89 510.28 447.60 520.14 479.47 521.88 C485.60 522.21 490.32 527.42 490.05 533.56 C488.84 562.01 482.90 589.65 472.24 616.49 C460.19 646.84 442.24 671.76 418.35 691.24 C394.41 710.77 364.60 720.45 328.99 720.45 C284.05 720.45 247.29 704.25 218.77 671.77 C190.21 639.27 176.00 598.45 176.00 549.38 C176.00 499.81 190.00 456.22 218.07 418.65 C246.14 381.07 283.71 350.95 330.72 328.25 C351.30 318.31 372.69 310.22 394.91 304.01 C406.44 300.78 414.32 315.45 405.26 323.28 Z"/><path fill="#FF6FA5" d="M763.20 323.28 L755.35 330.07 C732.50 351.56 720.99 380.36 720.99 416.57 C720.99 447.15 733.04 472.42 757.16 492.37 C778.83 510.28 805.54 520.14 837.40 521.88 C843.53 522.21 848.26 527.42 847.99 533.56 C846.77 562.01 840.83 589.65 830.17 616.49 C818.13 646.84 800.17 671.76 776.28 691.24 C752.35 710.77 722.54 720.45 686.92 720.45 C641.98 720.45 605.23 704.25 576.71 671.77 C548.15 639.27 533.94 598.45 533.94 549.38 C533.94 499.81 547.94 456.22 576.01 418.65 C604.08 381.07 641.65 350.95 688.66 328.25 C709.24 318.31 730.63 310.22 752.84 304.01 C764.37 300.78 772.26 315.45 763.20 323.28 Z"/></svg>
+<h1>Quote Mine</h1>
+<p class="phrase">Comedy gold from your friends</p>
+<p class="what">An iPhone app for saving the funny things your friends say: the quote, who said it, when, and what was going on.</p>
+<nav><a href="#support">Support and FAQ</a><a href="#privacy">Privacy Policy</a></nav>
+</header>
 
-  <section id="privacy">
-    <h2>Privacy Policy</h2>
-    <p class="date">Last updated December 14, 2026</p>
-    <p class="short">Quote Mine has no server of its own and collects nothing. Your quotes are kept on your iPhone and in your own iCloud, and a group’s quotes in the iCloud of the person who started it. The developer can’t see any of them.</p>
+<section id="support">
+<h2>Support and FAQ</h2>
+<p class="short">Email <a href="mailto:quotemine.app@gmail.com">quotemine.app@gmail.com</a>. Say what happened and what you expected, and a screenshot helps. In the app, tap the gear on the Quotes tab, then About Quote Mine, then Send Feedback.</p>
+<h3>Saving quotes</h3>
+<details><summary>How do I save a quote from Messages?</summary><ol><li>Touch and hold the message, then tap Select.</li><li>Select just the words they said.</li><li>In the menu that appears, tap Share. If you don’t see it, tap the arrow at the end of the menu.</li><li>Tap Quote Mine.</li><li>Pick who said it, then tap the checkmark. You’re back in the chat.</li></ol><p>If Quote Mine isn’t in the row of apps, it’s under More. The steps are in the app too: on the Quotes tab, tap the gear, then Save from Messages. A quote you save to a group this way reaches the group the next time you open Quote Mine.</p></details>
+<details><summary>Can I bring in quotes from a spreadsheet?</summary><p>Yes. Save the spreadsheet as a CSV file with a column named Person and a column named Quote. Date, Context, Quoted By, and Said At are read too when they’re there. On the Quotes tab, tap the gear, then Import Spreadsheet, and pick the file. You see what will come in before anything does, and quotes you already have aren’t added again. A quote can be up to 200 characters and 10 lines, and a longer one is left out.</p></details>
+<details><summary>Can I use Siri?</summary><p>Yes. Say “Add a quote in Quote Mine” or “Show me a quote in Quote Mine”. You can also find a quote by its words in your iPhone’s own search.</p></details>
+<details><summary>How do I put a quote on my Home Screen or Lock Screen?</summary><p>Add a widget the way you add any other, and look for Quote Mine. A Quote shows 1 of your quotes, a new one every hour or every day, on the Home Screen or the Lock Screen. New in a Group shows the newest quote added to a group, on the Home Screen. To choose which quotes a widget shows, or to star out swear words, touch and hold it, then tap Edit Widget. New Quote is also a control you can add to Control Center, the Lock Screen, or the Action button.</p></details>
+<h3>People</h3>
+<details><summary>How do I add a photo for someone?</summary><ol><li>On the People tab, touch and hold their name, then tap Edit Person.</li><li>Tap Add Photo, then Take Photo or Choose Photo.</li><li>Move and scale it, tap Choose, then tap the checkmark.</li></ol></details>
+<details><summary>The same person is listed twice. How do I fix it?</summary><p>On the People tab, touch and hold 1 of them, tap Merge into Another Person, then pick the other. Their quotes move together.</p></details>
+<h3>Groups</h3>
+<details><summary>How do I share quotes with friends?</summary><ol><li>On the Collections tab, tap +, then New Group. Name it, then tap the checkmark.</li><li>In the group, tap Invite Friends. The first time, choose the name friends see for you.</li><li>Send the invite by Messages or Mail.</li></ol><p>Everyone needs an iPhone with Quote Mine, signed in to iCloud. To invite more people later, open the group, tap Group Info at the top, then Invite More Friends. Your own quotes stay private. To share one, touch and hold it, then tap Copy to Group.</p></details>
+<details><summary>How do I remove someone from a group, or stop them from changing it?</summary><p>If you started the group, open it on the Collections tab, tap Group Info at the top, then tap their name. Choose Read Only, or tap Remove from Group. The quotes they added stay. To end it for everyone but you, tap Stop Sharing in Group Info. To delete it for everyone, tap Delete Group.</p></details>
+<details><summary>How do I leave a group?</summary><p>Open the group on the Collections tab, tap Group Info at the top, then Leave Group. The quotes you added stay in it for everyone else. To keep a copy of its quotes, tap Copy All to Quotes first.</p></details>
+<h3>Keeping your quotes safe</h3>
+<details><summary>Where are my quotes kept?</summary><p>On your iPhone, and in your own iCloud if you’re signed in. With iCloud on, a new iPhone signed in to the same Apple Account gets them back by itself. Give it a minute the first time. A group’s quotes are kept in the iCloud of the person who started it.</p></details>
+<details><summary>My quotes are gone. What happened?</summary><p>First check that you’re signed in to iCloud in your iPhone’s Settings, and that iCloud is on for Quote Mine. When iCloud is off, iOS takes the quotes it was keeping off your iPhone, and they come back when it’s on again. If a few quotes are missing, look in Recently Deleted, then in your backups.</p></details>
+<details><summary>I deleted a quote by mistake. Can I get it back?</summary><p>Yes, if it was one of your own. Recently Deleted keeps it for 30 days, with its collections.</p><ol><li>On the Collections tab, tap Recently Deleted. It’s there while it holds a quote.</li><li>Tap the quote, then tap Recover.</li></ol><p>A quote deleted from a group doesn’t go there. It may be in a backup.</p></details>
+<details><summary>How do I put quotes back from a backup?</summary><ol><li>On the Quotes tab, tap the gear, then Backups.</li><li>Tap a backup, then tap Quotes or a group.</li><li>Look over what will go back, then tap the checkmark.</li></ol><p>Quote Mine makes a backup the first time you open it each day, and before an import, a merge, or deleting a group. To make one yourself, tap Back Up Now. Backups hold quotes, not photos.</p></details>
+<details><summary>How do I get my quotes out?</summary><p>On the Quotes tab, tap the gear, then Export Spreadsheet, for a CSV file of your own quotes. For a group’s quotes, open the group, tap Group Info, then Export Spreadsheet. Each opens in Numbers or Excel and can be imported back into Quote Mine.</p></details>
+<details><summary>How do I delete everything?</summary><ol><li>If you started any groups, delete them first: open each one, tap Group Info, then Delete Group.</li><li>In your iPhone’s Settings, open your iCloud storage and delete Quote Mine’s data. It may be listed as nocontext, an earlier name of the app.</li><li>Delete the app. That removes your quotes, photos, and backups from your iPhone.</li></ol></details>
+<h3>The basics</h3>
+<details><summary>Which iPhones does it work on?</summary><p>Any iPhone with iOS 27 or later.</p></details>
+<details><summary>Does it cost anything?</summary><p>No. Quote Mine is free, with nothing locked.</p></details>
+</section>
 
-    <h3>What Quote Mine keeps, and where</h3>
-    <ul>
-      <li>What you put in it: quotes, the names of the people who said them, dates, places, context, your collections and favorites, and your name if you give it. All of it is stored on your iPhone.</li>
-      <li>If you’re signed in to iCloud, it’s also kept in your private iCloud storage, so it comes back on a new iPhone. That storage belongs to your Apple Account and is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. The developer has no access to it.</li>
-      <li>If iCloud is off, it’s kept on your iPhone alone.</li>
-      <li>Quote Mine backs up your quotes, and each group you’re in, on your iPhone. It keeps a backup for each of the last 7 days you opened it, then 1 a week for 2 months. They’re in the Files app, under Quote Mine, and in your iPhone’s own backups.</li>
-      <li>A widget on your Lock Screen shows a quote to anyone who can see your iPhone, without unlocking it.</li>
-    </ul>
+<section id="privacy">
+<h2>Privacy Policy</h2>
+<p class="date">Last updated December 22, 2026</p>
+<p class="short">Quote Mine has no server of its own and collects nothing. Your quotes are kept on your iPhone and in your own iCloud, and a group’s quotes in the iCloud of the person who started it. The developer can’t see any of them.</p>
+<h3>What Quote Mine keeps, and where</h3>
+<ul><li>What you put in it: quotes, dates, places, context, your collections and favorites, and your name if you give it. For the people you quote, it keeps their names and any photo, color, or emoji you choose for them. All of it is stored on your iPhone, along with your settings and a quote you haven’t finished.</li><li>If you’re signed in to iCloud, your quotes, the people in them, your collections, your favorites, and your name are also kept in your private iCloud storage, so they come back on a new iPhone. That storage belongs to your Apple Account and is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. The developer has no access to it.</li><li>If iCloud is off, new quotes are kept on your iPhone alone. If you turn iCloud off after using it, iOS takes the quotes it was keeping off your iPhone until iCloud is on again.</li><li>Quote Mine backs up your quotes, and the quotes of each group you’re in, on your iPhone. It keeps the backups from the last 7 days it made one, then 1 a week for 2 months, and clears older ones when it makes a new one. Backups hold no photos. They’re in the Files app, under Quote Mine, where you can delete them, and in your iPhone’s own backups.</li><li>A widget shows quotes to anyone who can see your iPhone. One on your Lock Screen shows them without unlocking it.</li></ul>
+<h3>Photos and the camera</h3>
+<ul><li>Photos are optional. You can give someone you quote a photo, from your photo library or the camera.</li><li>When you choose a photo, Quote Mine gets only the photo you pick. It has no access to the rest of your library.</li><li>Quote Mine asks for the camera only when you tap Take Photo. A photo you take there isn’t added to your photo library.</li><li>Quote Mine keeps a small square copy of the part you frame, without the original’s location or other details. It’s kept with that person, on your iPhone and in your iCloud.</li></ul>
+<h3>Groups</h3>
+<ul><li>A group is shared through iCloud and kept in the iCloud of the person who started it. Everyone in it sees its quotes with their details, the people in them with their photos, and who added each quote.</li><li>Everyone in a group sees the name you chose in Quote Mine. The person who started it also sees when you joined, and the phone number or email address your invite was sent to, until you join and again if you leave.</li><li>When you invite someone, iOS shows them the name on your Apple Account.</li><li>An invite opens only for the people it was sent to.</li><li>Your own quotes stay private. A quote goes into a group only when you put it there. If the person who said it is new to the group, their name, photo, color, and emoji go with it.</li><li>Anyone who can edit in a group can change its quotes and the people in them. A quote can be deleted only by whoever added it or the person who started the group.</li><li>Leaving a group takes it off your iPhone. Quotes you added stay in it for everyone else, with the name you chose.</li><li>Quote Mine backs up a group’s quotes on the iPhone of each person in it, and anyone in it can copy or export them.</li></ul>
+<h3>What Quote Mine doesn’t do</h3>
+<ul><li>It has no accounts and no sign-in of its own.</li><li>It has no analytics, no ads, no tracking, and no code from other companies.</li><li>It sells nothing. It shares quotes only with the people in a group, and only that group’s quotes.</li><li>It doesn’t read your contacts or your messages.</li></ul>
+<h3>Location and places</h3>
+<ul><li>Location is optional. Quote Mine asks for it only when you tap Current Location while filling in where a quote was said, or Near Me when you save from Messages, to suggest places near you.</li><li>Your location, and what’s in that field, go to Apple Maps to find places. After you’ve used your location, places you search for are ranked near you until you close the app. Quote Mine doesn’t save your location. It saves only the name of the place you pick or type, with the quote.</li><li>You can turn location off for Quote Mine at any time in your iPhone’s Settings. If you tap Current Location after that, iOS asks you first.</li></ul>
+<h3>Search, Siri, and Shortcuts</h3>
+<ul><li>So you can find quotes from your iPhone’s own search, Quote Mine adds your quotes and your groups’ quotes to the search index on your iPhone: the words, who said them, the date, the context, and the group’s name. A quote you delete is taken out.</li><li>Siri and Shortcuts can add a quote or show one of yours when asked. Siri may do this while your iPhone is locked. What you say to Siri is handled by Apple under its own privacy policy.</li></ul>
+<h3>What you send</h3>
+<ul><li>A quote card or a spreadsheet you send from Quote Mine goes only where you send it.</li><li>When you share words into Quote Mine from Messages or another app, it reads only those words, and saves them only if you add the quote.</li><li>A spreadsheet you import is read on your iPhone.</li></ul>
+<h3>What Apple may pass along</h3>
+<ul><li>If you’ve chosen on your iPhone to share analytics with app developers, Apple gives the developer crash reports and usage numbers that don’t identify you.</li><li>If you test a beta through TestFlight, Apple shares crash reports and any feedback you send, and your name and email address if you were invited by email.</li><li>If you email the developer, your address and what you write are used only to answer you.</li></ul>
+<h3>Deleting your data</h3>
+<ul><li>When you delete one of your own quotes, it goes to Recently Deleted, on your iPhone and in your iCloud, for 30 days. After that, it’s permanently deleted the next time you open Quote Mine. To delete it sooner, open Recently Deleted on the Collections tab and delete it there.</li><li>A quote deleted from a group is deleted for everyone in it right away. It doesn’t go to Recently Deleted.</li><li>A person can be deleted once they have no quotes. Their photo is deleted with them, and so are any of their quotes in Recently Deleted. You can remove a photo at any time in Edit Person.</li><li>Deleting a collection doesn’t delete the quotes in it.</li><li>Backups on your iPhone can keep a copy of a deleted quote for about 2 months, or longer if no new backup is made. You can delete backups sooner in the Files app, under Quote Mine.</li><li>Deleting a group you started removes it from everyone’s iPhone and from iCloud. Quotes people copied into their own, and backups on their iPhones, stay.</li><li>Deleting the app removes what’s on your iPhone, its backups included. What’s in iCloud can be removed from your iPhone’s iCloud storage settings, where it may be listed as nocontext, an earlier name of the app. That can also remove groups you started, for everyone in them.</li><li>The developer holds none of your quotes or photos, so there’s nothing to ask to have deleted. An email you sent is deleted if you ask.</li></ul>
+<h3>Children</h3>
+<p>Quote Mine collects no data from anyone, children included.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the new one goes on this page with a new date at the top.</p>
+<h3>Contact</h3>
+<p>Cody Gilbert, <a href="mailto:quotemine.app@gmail.com">quotemine.app@gmail.com</a></p>
+</section>
 
-    <h3>Groups</h3>
-    <ul>
-      <li>A group is shared through iCloud and kept in the iCloud of the person who started it. Everyone in it sees its quotes and who added each one.</li>
-      <li>Everyone in a group sees the name you chose in Quote Mine. The person who started it sees the phone number or email address an invite was sent to, until that person joins.</li>
-      <li>An invite opens only for the people it was sent to.</li>
-      <li>Your own quotes stay private. A quote goes into a group only when you add it there or copy it in.</li>
-      <li>Leaving a group takes it off your iPhone. Quotes you added stay in it for everyone else. The person who started it can delete any quote in it, or the whole group.</li>
-    </ul>
-
-    <h3>What Quote Mine doesn’t do</h3>
-    <ul>
-      <li>It has no accounts and no sign-in.</li>
-      <li>It has no analytics, no ads, no tracking, and no code from other companies that collects data.</li>
-      <li>It sells nothing. It shares quotes only with the people you invite to a group, and only that group’s quotes.</li>
-    </ul>
-
-    <h3>Location and places</h3>
-    <ul>
-      <li>Location is optional. Quote Mine asks for it only when you tap the location arrow while filling in where a quote was said, to suggest places near you.</li>
-      <li>Your location, and what you type in that field, go to Apple Maps to find places. Quote Mine doesn’t save your location. It saves only the name of the place you pick or type, with the quote.</li>
-      <li>You can turn location off for Quote Mine at any time in your iPhone’s Settings.</li>
-    </ul>
-
-    <h3>What you send</h3>
-    <ul>
-      <li>A quote card or a spreadsheet you send from Quote Mine goes only where you send it.</li>
-      <li>Words you share into Quote Mine from Messages or another app are saved as a quote, and nothing else is read.</li>
-    </ul>
-
-    <h3>What Apple may pass along</h3>
-    <ul>
-      <li>If you’ve chosen on your iPhone to share analytics with app developers, Apple gives the developer crash reports and usage numbers that don’t identify you.</li>
-      <li>If you test a beta through TestFlight, Apple shares crash reports and any feedback you send, and your name and email address if you were invited by email.</li>
-      <li>If you email the developer, your address and what you write are used only to answer you.</li>
-    </ul>
-
-    <h3>Deleting your data</h3>
-    <ul>
-      <li>Deleting a quote, a person, or a collection in the app removes it from your iPhone and from your iCloud. Your backups on your iPhone keep a copy for up to 2 months.</li>
-      <li>Deleting a group you started removes it and its quotes from everyone’s iPhone and iCloud.</li>
-      <li>Deleting the app removes what’s on your iPhone, its backups included. What’s in iCloud can be removed from your iPhone’s iCloud storage settings, where it may be listed as nocontext, an earlier name of the app.</li>
-      <li>The developer holds none of your data, so there’s nothing to ask him to delete. An email you sent is deleted if you ask.</li>
-    </ul>
-
-    <h3>Children</h3>
-    <p>Quote Mine collects no data from anyone, children included.</p>
-
-    <h3>Changes</h3>
-    <p>If this policy changes, the new one goes on this page with a new date at the top.</p>
-
-    <h3>Contact</h3>
-    <p>Cody Gilbert, <a href="mailto:quotemine.app@gmail.com">quotemine.app@gmail.com</a></p>
-  </section>
-
-  <section id="support">
-    <h2>Support</h2>
-    <p class="date">Questions, problems, and ideas</p>
-    <p class="short">Email <a href="mailto:quotemine.app@gmail.com">quotemine.app@gmail.com</a>. Say what happened and what you expected, and a screenshot helps.</p>
-
-    <h3>Where are my quotes kept?</h3>
-    <p>On your iPhone, and in your own iCloud if you’re signed in. With iCloud on, a new iPhone signed in to the same Apple Account gets them back by itself. Give it a minute the first time. A group’s quotes are kept in the iCloud of the person who started it.</p>
-
-    <h3>How do I share quotes with friends?</h3>
-    <p>Start a group on the Groups tab, then invite friends from its Group Info by Messages or Mail. Everyone needs to be signed in to iCloud. Your own quotes stay private: copy one into a group when you want to share it.</p>
-
-    <h3>How do I save a quote from Messages?</h3>
-    <ol>
-      <li>Touch and hold the message, then tap Select.</li>
-      <li>Drag to select just the words they said.</li>
-      <li>In the menu that appears, tap the arrow at its end, then Share.</li>
-      <li>Tap Quote Mine.</li>
-      <li>Pick who said it, then tap Add. You’re back in the chat.</li>
-    </ol>
-    <p>The first time, Quote Mine may be under More, at the end of the row of apps. The steps are in the app too, under Settings, Save from Messages.</p>
-
-    <h3>Can I bring in quotes from a spreadsheet?</h3>
-    <p>Yes. Save the spreadsheet as a CSV file with a column named Person and a column named Quote. Date, Context, Quoted By, and Said At are read too when they’re there. Then open Settings, Import a Spreadsheet. You see what will come in before anything does, and a quote never comes in twice.</p>
-
-    <h3>How do I get my quotes out?</h3>
-    <p>Settings, Export a Spreadsheet makes a CSV file of your own quotes, and Export a Spreadsheet on a group’s Group Info does the same for that group. Each opens in Numbers or Excel and reads straight back into Quote Mine.</p>
-
-    <h3>Does it cost anything?</h3>
-    <p>No. Quote Mine is free, with nothing locked.</p>
-  </section>
-
-  <footer>Quote Mine is made by Cody Gilbert.</footer>
+<footer>Quote Mine is made by Cody Gilbert.</footer>
 </main>
 </body>
 </html>
